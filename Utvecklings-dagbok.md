@@ -13,3 +13,11 @@ Idag har jag gjort så man kan klicka på kundvagn ikonen så den sväller upp o
 Nästa gång ska jag göra insidan av kundvagnen.
 
 ***
+
+2019/03/21
+
+Idag har jag gjort en info sida och en sida för bullarna jag säljer.
+
+Nästa gång ska jag börja anpassa den för desktop
+
+***
