@@ -21,3 +21,9 @@ Idag har jag gjort en info sida och en sida för bullarna jag säljer.
 Nästa gång ska jag börja anpassa den för desktop
 
 ***
+
+2019/03/28
+
+Idag har jag fixa några positions och själva pc sidan. doc gick min kundvagn sönder under denna process.
+
+***
